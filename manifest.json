@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Lead Finder V2 - Batch Collector",
+  "version": "2.0.0",
+  "description": "User-initiated batch extraction of visible public business listings from the current page.",
+  "action": {"default_popup": "popup.html", "default_title": "Lead Finder V2"},
+  "permissions": ["activeTab", "scripting", "storage", "downloads"]
+}
